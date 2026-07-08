@@ -9,7 +9,6 @@ Full-featured Bale (بله) messenger adapter for Hermes Agent.
 - ✅ Typing indicator (sendChatAction)
 - ✅ Inline keyboard for approvals
 - ✅ Markdown formatting support
-- ✅ Table conversion (Unicode box drawing)
 - ✅ Error handling and retry logic
 
 ## Installation
